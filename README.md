@@ -328,3 +328,11 @@ This project is open source and available under the **MIT License**. See the LIC
   [📖 Documentation](#) • 
   [🐛 Report Issue](https://github.com/VisionStack-404/HoloGraphic/issues)
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/VisionStack-404/HoloGraphic/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+<!---LeetCode Topics End-->
