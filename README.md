@@ -355,4 +355,12 @@ This project is open source and available under the **MIT License**. See the LIC
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/VisionStack-404/HoloGraphic/tree/master/0146-lru-cache) |
+## Array
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/VisionStack-404/HoloGraphic/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/VisionStack-404/HoloGraphic/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
