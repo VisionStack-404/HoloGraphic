@@ -337,4 +337,5 @@ This project is open source and available under the **MIT License**. See the LIC
 | [1068-product-sales-analysis-i](https://github.com/VisionStack-404/HoloGraphic/tree/master/1068-product-sales-analysis-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/VisionStack-404/HoloGraphic/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/VisionStack-404/HoloGraphic/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/VisionStack-404/HoloGraphic/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
