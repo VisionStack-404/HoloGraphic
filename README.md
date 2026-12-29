@@ -346,6 +346,7 @@ This project is open source and available under the **MIT License**. See the LIC
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/VisionStack-404/HoloGraphic/tree/master/0001-two-sum) |
 | [0146-lru-cache](https://github.com/VisionStack-404/HoloGraphic/tree/master/0146-lru-cache) |
 ## Linked List
 |  |
@@ -362,6 +363,7 @@ This project is open source and available under the **MIT License**. See the LIC
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/VisionStack-404/HoloGraphic/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/VisionStack-404/HoloGraphic/tree/master/0011-container-with-most-water) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/VisionStack-404/HoloGraphic/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
