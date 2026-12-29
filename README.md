@@ -362,9 +362,18 @@ This project is open source and available under the **MIT License**. See the LIC
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/VisionStack-404/HoloGraphic/tree/master/0011-container-with-most-water) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/VisionStack-404/HoloGraphic/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/VisionStack-404/HoloGraphic/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/VisionStack-404/HoloGraphic/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/VisionStack-404/HoloGraphic/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
