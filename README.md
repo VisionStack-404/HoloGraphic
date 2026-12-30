@@ -366,6 +366,7 @@ This project is open source and available under the **MIT License**. See the LIC
 | [0001-two-sum](https://github.com/VisionStack-404/HoloGraphic/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/VisionStack-404/HoloGraphic/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/VisionStack-404/HoloGraphic/tree/master/0015-3sum) |
+| [0611-valid-triangle-number](https://github.com/VisionStack-404/HoloGraphic/tree/master/0611-valid-triangle-number) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/VisionStack-404/HoloGraphic/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
@@ -376,12 +377,19 @@ This project is open source and available under the **MIT License**. See the LIC
 | ------- |
 | [0011-container-with-most-water](https://github.com/VisionStack-404/HoloGraphic/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/VisionStack-404/HoloGraphic/tree/master/0015-3sum) |
+| [0611-valid-triangle-number](https://github.com/VisionStack-404/HoloGraphic/tree/master/0611-valid-triangle-number) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/VisionStack-404/HoloGraphic/tree/master/0011-container-with-most-water) |
+| [0611-valid-triangle-number](https://github.com/VisionStack-404/HoloGraphic/tree/master/0611-valid-triangle-number) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/VisionStack-404/HoloGraphic/tree/master/0015-3sum) |
+| [0611-valid-triangle-number](https://github.com/VisionStack-404/HoloGraphic/tree/master/0611-valid-triangle-number) |
+## Binary Search
+|  |
+| ------- |
+| [0611-valid-triangle-number](https://github.com/VisionStack-404/HoloGraphic/tree/master/0611-valid-triangle-number) |
 <!---LeetCode Topics End-->
