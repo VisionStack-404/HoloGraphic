@@ -401,4 +401,5 @@ This project is open source and available under the **MIT License**. See the LIC
 | ------- |
 | [0443-string-compression](https://github.com/VisionStack-404/HoloGraphic/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/VisionStack-404/HoloGraphic/tree/master/0696-count-binary-substrings) |
+| [1446-consecutive-characters](https://github.com/VisionStack-404/HoloGraphic/tree/master/1446-consecutive-characters) |
 <!---LeetCode Topics End-->
