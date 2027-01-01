@@ -379,6 +379,7 @@ This project is open source and available under the **MIT License**. See the LIC
 | ------- |
 | [0011-container-with-most-water](https://github.com/VisionStack-404/HoloGraphic/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/VisionStack-404/HoloGraphic/tree/master/0015-3sum) |
+| [0443-string-compression](https://github.com/VisionStack-404/HoloGraphic/tree/master/0443-string-compression) |
 | [0611-valid-triangle-number](https://github.com/VisionStack-404/HoloGraphic/tree/master/0611-valid-triangle-number) |
 | [0696-count-binary-substrings](https://github.com/VisionStack-404/HoloGraphic/tree/master/0696-count-binary-substrings) |
 ## Greedy
@@ -398,5 +399,6 @@ This project is open source and available under the **MIT License**. See the LIC
 ## String
 |  |
 | ------- |
+| [0443-string-compression](https://github.com/VisionStack-404/HoloGraphic/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/VisionStack-404/HoloGraphic/tree/master/0696-count-binary-substrings) |
 <!---LeetCode Topics End-->
